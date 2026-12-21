@@ -12,4 +12,4 @@ We interrupted the transfer inside the test while Wi-Fi stayed on. Losing the wi
 
 ---
 
-[← Station sees a Bluetooth signal from the Android preview](062-bluetooth-phone-to-laptop.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Station sees a Bluetooth signal from the Android preview](062-bluetooth-phone-to-laptop.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [An exchange continues while the map is out of sight →](064-file-progress-across-tabs.md)
