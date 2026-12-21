@@ -12,4 +12,4 @@ We checked the warning, the pause and the manual restart. Measuring how much cha
 
 ---
 
-[← Station can recognize a PC that runs without a battery](068-desktop-power.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Station can recognize a PC that runs without a battery](068-desktop-power.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Zoom out to see the whole map →](070-map-overview.md)
