@@ -12,4 +12,4 @@ When the devices were idle, the line was faint again with the switch still on. W
 
 ---
 
-[← Zoom out to see the whole map](070-map-overview.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Zoom out to see the whole map](070-map-overview.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Reading the gaps in a green line →](072-dashed-links.md)
