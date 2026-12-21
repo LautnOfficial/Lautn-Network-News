@@ -12,4 +12,4 @@ We tested those cases with simulated power readings on Windows. The next step is
 
 ---
 
-[← Home now shows when a search is running](067-home-search-status.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Home now shows when a search is running](067-home-search-status.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Android pauses a nearby search when the battery runs low →](069-battery-pause.md)

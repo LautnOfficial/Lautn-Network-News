@@ -6,7 +6,7 @@ What can two people sitting next to each other still do with their phones and co
 
 At Lautn, we're building **Lautn Network** to help nearby devices stay connected during interruptions. Our goal is for people to keep using familiar apps and choose when their own device can help. We started with Android phones and **Lautn Network Station** for Windows.
 
-[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/068-desktop-power.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
+[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/069-battery-pause.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
 
 ## Where the preview stands
 
@@ -114,3 +114,4 @@ Each post covers one milestone and describes where we tested it. The dates below
 - 066 &nbsp; [Three departures and three returns on the Android map](posts/066-map-retest.md)
 - 067 &nbsp; [Home now shows when a search is running](posts/067-home-search-status.md)
 - 068 &nbsp; [Station can recognize a PC that runs without a battery](posts/068-desktop-power.md)
+- 069 &nbsp; [Android pauses a nearby search when the battery runs low](posts/069-battery-pause.md)
