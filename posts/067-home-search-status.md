@@ -12,4 +12,4 @@ The next check is the one that prompted this change. We still need to see the ne
 
 ---
 
-[← Three departures and three returns on the Android map](066-map-retest.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Three departures and three returns on the Android map](066-map-retest.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Station can recognize a PC that runs without a battery →](068-desktop-power.md)
