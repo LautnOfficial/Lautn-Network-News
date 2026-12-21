@@ -6,7 +6,7 @@ What can two people sitting next to each other still do with their phones and co
 
 At Lautn, we're building **Lautn Network** to help nearby devices stay connected during interruptions. Our goal is for people to keep using familiar apps and choose when their own device can help. We started with Android phones and **Lautn Network Station** for Windows.
 
-[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/072-dashed-links.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
+[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/073-map-legend.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
 
 ## Where the preview stands
 
@@ -124,3 +124,4 @@ Each post covers one milestone and describes where we tested it. The dates below
 ### December 21, 2026 · Preview 18
 
 - 072 &nbsp; [Reading the gaps in a green line](posts/072-dashed-links.md)
+- 073 &nbsp; [More room for the map](posts/073-map-legend.md)

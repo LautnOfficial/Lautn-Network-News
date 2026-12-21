@@ -12,4 +12,4 @@ The pattern describes a constraint on the device. To find out how fast a file ac
 
 ---
 
-[← A quiet highlight for the route in use](071-route-highlight.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← A quiet highlight for the route in use](071-route-highlight.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [More room for the map →](073-map-legend.md)
