@@ -6,7 +6,7 @@ What can two people sitting next to each other still do with their phones and co
 
 At Lautn, we're building **Lautn Network** to help nearby devices stay connected during interruptions. Our goal is for people to keep using familiar apps and choose when their own device can help. We started with Android phones and **Lautn Network Station** for Windows.
 
-[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/065-phone-map-return.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
+[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/066-map-retest.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
 
 ## Where the preview stands
 
@@ -108,3 +108,7 @@ Each post covers one milestone and describes where we tested it. The dates below
 - 063 &nbsp; [A phone and laptop finish an interrupted file transfer over Wi-Fi](posts/063-wifi-file-recovery.md)
 - 064 &nbsp; [An exchange continues while the map is out of sight](posts/064-file-progress-across-tabs.md)
 - 065 &nbsp; [Watching a laptop leave and rejoin the phone's map](posts/065-phone-map-return.md)
+
+### December 21, 2026 · Preview 16
+
+- 066 &nbsp; [Three departures and three returns on the Android map](posts/066-map-retest.md)

@@ -12,4 +12,4 @@ This is why we're testing departures as well as arrivals. The map can recover, b
 
 ---
 
-[← An exchange continues while the map is out of sight](064-file-progress-across-tabs.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← An exchange continues while the map is out of sight](064-file-progress-across-tabs.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Three departures and three returns on the Android map →](066-map-retest.md)
