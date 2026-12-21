@@ -12,4 +12,4 @@ A dot tells us that Station heard a compatible signal. It doesn't verify the sen
 
 ---
 
-[← Preview 15 reaches a physical Android phone](061-preview-15-phone.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Preview 15 reaches a physical Android phone](061-preview-15-phone.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [A phone and laptop finish an interrupted file transfer over Wi-Fi →](063-wifi-file-recovery.md)
