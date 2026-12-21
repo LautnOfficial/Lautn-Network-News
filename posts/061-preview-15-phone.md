@@ -12,4 +12,4 @@ That gave us a working phone for the next round of tests with Lautn Network Stat
 
 ---
 
-[← Did the Bluetooth dot actually appear on screen?](060-bluetooth-map.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Did the Bluetooth dot actually appear on screen?](060-bluetooth-map.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Station sees a Bluetooth signal from the Android preview →](062-bluetooth-phone-to-laptop.md)

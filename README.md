@@ -6,15 +6,15 @@ What can two people sitting next to each other still do with their phones and co
 
 At Lautn, we're building **Lautn Network** to help nearby devices stay connected during interruptions. Our goal is for people to keep using familiar apps and choose when their own device can help. We started with Android phones and **Lautn Network Station** for Windows.
 
-[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/061-preview-15-phone.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
+[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/062-bluetooth-phone-to-laptop.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
 
 ## Where the preview stands
 
 **December 21, 2026** · In development
 
-- **On physical devices** · [An Android phone and a Windows laptop exchanged test data over Wi-Fi](posts/044-first-wifi-exchange.md). [We could follow the exchange while switching tabs](posts/047-progress-across-tabs.md).
+- **On physical devices** · [An Android phone and a Windows laptop exchanged test data over Wi-Fi](posts/044-first-wifi-exchange.md). [Station received a Bluetooth signal](posts/062-bluetooth-phone-to-laptop.md).
 - **In the lab** · [An interrupted file transfer resumed over virtual Ethernet](posts/057-ethernet-file.md). [Two Android emulators found each other over Bluetooth](posts/059-bluetooth-without-wifi.md) with Wi-Fi off.
-- **Still ahead** · Tests on a physical wired connection and between a phone and laptop over Bluetooth. The preview has no public release yet. Internet sharing remains disabled.
+- **Still ahead** · A wired test on physical hardware and two-way Bluetooth discovery with Station. The preview has no public release yet. Internet sharing remains disabled.
 
 ## The development journal
 
@@ -104,3 +104,4 @@ Each post covers one milestone and describes where we tested it. The dates below
 ### December 21, 2026 · Back on the physical phone and laptop
 
 - 061 &nbsp; [Preview 15 reaches a physical Android phone](posts/061-preview-15-phone.md)
+- 062 &nbsp; [Station sees a Bluetooth signal from the Android preview](posts/062-bluetooth-phone-to-laptop.md)
