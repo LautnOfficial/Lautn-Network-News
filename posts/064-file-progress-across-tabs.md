@@ -12,4 +12,4 @@ The test also revealed a confusing detail. Home still said “Inactive” while 
 
 ---
 
-[← A phone and laptop finish an interrupted file transfer over Wi-Fi](063-wifi-file-recovery.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← A phone and laptop finish an interrupted file transfer over Wi-Fi](063-wifi-file-recovery.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Watching a laptop leave and rejoin the phone's map →](065-phone-map-return.md)
