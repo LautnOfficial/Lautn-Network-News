@@ -12,4 +12,4 @@ We've checked the layout with 16 sample positions. We still need to see how easy
 
 ---
 
-[← Android pauses a nearby search when the battery runs low](069-battery-pause.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Android pauses a nearby search when the battery runs low](069-battery-pause.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [A quiet highlight for the route in use →](071-route-highlight.md)
