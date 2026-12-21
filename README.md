@@ -6,7 +6,7 @@ What can two people sitting next to each other still do with their phones and co
 
 At Lautn, we're building **Lautn Network** to help nearby devices stay connected during interruptions. Our goal is for people to keep using familiar apps and choose when their own device can help. We started with Android phones and **Lautn Network Station** for Windows.
 
-[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/060-bluetooth-map.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
+[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/061-preview-15-phone.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
 
 ## Where the preview stands
 
@@ -100,3 +100,7 @@ Each post covers one milestone and describes where we tested it. The dates below
 - 058 &nbsp; [Leaving, coming back and losing a connection without warning](posts/058-ethernet-return.md)
 - 059 &nbsp; [Two Android emulators find each other over Bluetooth](posts/059-bluetooth-without-wifi.md)
 - 060 &nbsp; [Did the Bluetooth dot actually appear on screen?](posts/060-bluetooth-map.md)
+
+### December 21, 2026 · Back on the physical phone and laptop
+
+- 061 &nbsp; [Preview 15 reaches a physical Android phone](posts/061-preview-15-phone.md)

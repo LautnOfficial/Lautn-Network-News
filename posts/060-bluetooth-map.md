@@ -12,4 +12,4 @@ We reviewed seven screenshots from the completed run. The next question is how t
 
 ---
 
-[← Two Android emulators find each other over Bluetooth](059-bluetooth-without-wifi.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Two Android emulators find each other over Bluetooth](059-bluetooth-without-wifi.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Preview 15 reaches a physical Android phone →](061-preview-15-phone.md)
