@@ -12,4 +12,4 @@ We still don’t know whether the lab issue caused the original delay. These thr
 
 ---
 
-[← Watching a laptop leave and rejoin the phone's map](065-phone-map-return.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Watching a laptop leave and rejoin the phone's map](065-phone-map-return.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Home now shows when a search is running →](067-home-search-status.md)
