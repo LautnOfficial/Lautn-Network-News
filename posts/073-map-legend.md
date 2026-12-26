@@ -12,4 +12,4 @@ We opened, closed and reopened the window on a Windows laptop during a nearby se
 
 ---
 
-[← Reading the gaps in a green line](072-dashed-links.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Reading the gaps in a green line](072-dashed-links.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [A new Wi-Fi connection needs a new start →](074-wifi-search-pause.md)
