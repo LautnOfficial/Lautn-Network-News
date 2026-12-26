@@ -12,4 +12,4 @@ Choosing a file here keeps it on the computer. This step only checks its content
 
 ---
 
-[← Station gets a Windows installer](077-windows-setup.md) &nbsp; · &nbsp; [All posts](../README.md)
+[← Station gets a Windows installer](077-windows-setup.md) &nbsp; · &nbsp; [All posts](../README.md) &nbsp; · &nbsp; [Station opens with the controls in reach →](079-station-workspace.md)

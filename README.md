@@ -6,15 +6,15 @@ What can two people sitting next to each other still do with their phones and co
 
 At Lautn, we're building **Lautn Network** to help nearby devices stay connected during interruptions. Our goal is for people to keep using familiar apps and choose when their own device can help. We started with Android phones and **Lautn Network Station** for Windows.
 
-[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/078-local-file-check.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
+[Start at the beginning](posts/001-why-lautn-network.md) &nbsp; · &nbsp; [Read the latest post](posts/081-android-update-transfer.md) &nbsp; · &nbsp; [Follow by Atom](https://github.com/LautnOfficial/Lautn-Network-News/commits/main.atom)
 
 ## Where the preview stands
 
 **December 26, 2026** · In development
 
-- **On physical devices** · [Station now has a Windows installer](posts/077-windows-setup.md). [An Android phone and a Windows laptop resumed interrupted file transfers over Wi-Fi](posts/063-wifi-file-recovery.md). [Station received a Bluetooth signal](posts/062-bluetooth-phone-to-laptop.md).
+- **On physical devices** · [Station now has a Windows installer](posts/077-windows-setup.md). [An Android phone and a Windows laptop resumed interrupted file transfers over Wi-Fi](posts/063-wifi-file-recovery.md). [The phone and laptop found each other over Bluetooth](posts/080-bluetooth-both-ways.md).
 - **In the lab** · [An interrupted file transfer resumed over virtual Ethernet](posts/057-ethernet-file.md). [Two Android emulators found each other over Bluetooth](posts/059-bluetooth-without-wifi.md) with Wi-Fi off.
-- **Still ahead** · A wired test on physical hardware and two-way Bluetooth discovery with Station. The preview has no public release yet. Internet sharing remains disabled.
+- **Still ahead** · A wired test on physical hardware and Bluetooth checks across more devices. The preview has no public release yet. Internet sharing remains disabled.
 
 ## The development journal
 
@@ -136,3 +136,9 @@ Each post covers one milestone and describes where we tested it. The dates below
 - 076 &nbsp; [Checking a transfer from the home screen](posts/076-station-preview-transfer.md)
 - 077 &nbsp; [Station gets a Windows installer](posts/077-windows-setup.md)
 - 078 &nbsp; [Check a file before sharing it](posts/078-local-file-check.md)
+
+### December 26, 2026 · Station Preview 23 and Android
+
+- 079 &nbsp; [Station opens with the controls in reach](posts/079-station-workspace.md)
+- 080 &nbsp; [A phone and a laptop find each other over Bluetooth](posts/080-bluetooth-both-ways.md)
+- 081 &nbsp; [Testing a phone update against Station](posts/081-android-update-transfer.md)
